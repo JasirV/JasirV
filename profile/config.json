@@ -1,0 +1,126 @@
+{
+  "githubUsername": "JasirV",
+  "name": "Jasir",
+  "role": "Full Stack Developer building thoughtful web apps and SaaS products",
+  "location": "Dubai, UAE",
+  "accent": "red",
+  "photo": "profile/photo.jpg",
+  "about": [
+    {
+      "message": "Building full-stack SaaS products and practical business software",
+      "date": "now"
+    },
+    {
+      "message": "Learning AI agents, MCP, RAG and better product architecture",
+      "date": "this week"
+    },
+    {
+      "message": "Shipped a promo-code checkout flow for Majlis",
+      "date": "Dec 2026"
+    },
+    {
+      "message": "Started my professional developer journey",
+      "date": "2023"
+    }
+  ],
+  "stack": [
+    "JavaScript",
+    "TypeScript",
+    "React",
+    "Next.js",
+    "Node.js",
+    "Express",
+    "MongoDB",
+    "PostgreSQL",
+    "Prisma",
+    "Supabase",
+    "Tailwind CSS",
+    "Docker",
+    "Git",
+    "AWS",
+    "OpenAI",
+    "Figma"
+  ],
+  "projects": [
+    {
+      "name": "Majlis Loyalty",
+      "url": "https://github.com/JasirV/Majlis-loyalty",
+      "description": "A premium loyalty and ordering platform with a promo-code checkout experience.",
+      "language": "TypeScript",
+      "tags": [
+        "Next.js",
+        "Supabase",
+        "SaaS"
+      ]
+    },
+    {
+      "name": "Kaya Mobile API",
+      "url": "https://github.com/JasirV/kaya-mobile-api",
+      "description": "A Node.js API project structured for a mobile application backend.",
+      "language": "TypeScript",
+      "tags": [
+        "Node.js",
+        "API",
+        "Backend"
+      ]
+    },
+    {
+      "name": "Developer Portfolio",
+      "url": "https://jasirv.github.io/portfolio/",
+      "description": "My personal portfolio showcasing selected work and developer experience.",
+      "language": "JavaScript",
+      "tags": [
+        "Portfolio",
+        "Frontend",
+        "Web"
+      ]
+    },
+    {
+      "name": "High Hydration",
+      "url": "https://github.com/JasirV?tab=repositories",
+      "description": "A water-supply management application concept for everyday operations.",
+      "language": "JavaScript",
+      "tags": [
+        "Management",
+        "MERN",
+        "Full stack"
+      ]
+    }
+  ],
+  "links": {
+    "instagram": "",
+    "github": "https://github.com/JasirV",
+    "linkedin": "https://www.linkedin.com/in/jasirv/",
+    "email": ""
+  },
+  "sampleData": {
+    "commits": 386,
+    "pullRequests": 42,
+    "issues": 27,
+    "stars": 58,
+    "repositories": 18,
+    "followers": 34,
+    "languages": [
+      {
+        "name": "TypeScript",
+        "percent": 36
+      },
+      {
+        "name": "JavaScript",
+        "percent": 32
+      },
+      {
+        "name": "CSS",
+        "percent": 18
+      },
+      {
+        "name": "HTML",
+        "percent": 14
+      }
+    ],
+    "totalContributions": 742,
+    "currentStreak": 6,
+    "longestStreak": 18,
+    "longestStreakDates": "2026-04-08 — 2026-04-25"
+  }
+}

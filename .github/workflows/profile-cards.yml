@@ -1,0 +1,46 @@
+name: Build animated profile cards
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 5 * * *'
+  push:
+    paths:
+      - 'profile/**'
+      - '!profile/cards/**'
+      - 'package.json'
+      - 'package-lock.json'
+      - '.github/workflows/profile-cards.yml'
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install dependencies
+        run: npm install --no-audit --no-fund
+      - name: Fetch public GitHub data
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: npm run fetch
+      - name: Render SVG cards and README
+        run: npm run render
+      - name: Commit generated cards when changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md profile/cards/ package-lock.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: refresh animated profile cards"
+            git push
+          else
+            echo "No generated changes to commit."
+          fi
